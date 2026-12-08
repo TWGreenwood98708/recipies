@@ -5,7 +5,8 @@
 - Avocado
 - Lime
 - Salt
-- Chille
+- Chili
 
 ## Instructions
 
+1. Put an avocado in a bowl
