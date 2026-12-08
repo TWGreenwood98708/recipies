@@ -5,6 +5,7 @@
 - Avocado
 - Lime
 - Salt
+- Chille
 
 ## Intstructions
 
