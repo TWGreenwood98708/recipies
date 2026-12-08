@@ -7,5 +7,5 @@
 - Salt
 - Chille
 
-## Intstructions
+## Instructions
 
