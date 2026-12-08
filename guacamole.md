@@ -2,5 +2,9 @@
 
 ## Ingredients
 
+- Avocado
+- Lemon
+- Salt
+
 ## Intstructions
 
